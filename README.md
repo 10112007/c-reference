@@ -4,7 +4,7 @@ This repository contains various C programming study materials, including source
 
 ---
 
-## **Author: [***`Swarnadeep Paul`***](https://github.com/coderswarna)**
+## **Author: [***`Swarnadeep Paul`***](https://github.com/codewithchill)**
 
 ## **Contents**
 
@@ -29,3 +29,4 @@ Below is a list of files in this folder:
 - Just make a pull request with detailed notes
 
 ---
+
